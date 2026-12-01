@@ -1,8 +1,0 @@
-streamlit
-pandas
-numpy
-plotly
-scipy
-openpyxl
-statsmodels
-xlrd
